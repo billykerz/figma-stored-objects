@@ -1,0 +1,14 @@
+{
+  "name": "marketing-process-tool",
+  "version": "1.0.0",
+  "description": "Marketing process management tool: from asset-led to storytelling-led. Manages the 7-stage strategy & narrative driven workflow.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "cli": "node src/cli/cli.js",
+    "demo": "node src/demo.js"
+  },
+  "keywords": ["marketing", "process", "workflow", "storytelling", "campaign"],
+  "license": "MIT"
+}
